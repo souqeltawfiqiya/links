@@ -1,0 +1,35 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سوق التوفيقية</title>
+<meta name="claude:search" content="صفحة روابط سوق التوفيقية لكماليات وإكسسوارات السيارات: السوشيال ميديا وواتساب والخريطة والتقييم وانستاباي. Link-in-bio page with social media icons.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f3f5;--fg:#17191d;--tile:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17191d;--fg:#f5f5f5;--tile:#24272d;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#17191d;--fg:#f5f5f5;--tile:#24272d;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Cairo,Tahoma,sans-serif;text-align:center}
+main{max-width:360px;margin:auto;padding:48px 20px}
+.logo{width:96px;height:96px;margin:auto;border-radius:50%;background:#ffb000;color:#17191d;display:grid;place-items:center;font-size:40px;font-weight:700}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+a,button{font:inherit;border:0;cursor:pointer;border-bottom:4px solid #ffb000;background:var(--tile);color:var(--fg);text-decoration:none;border-radius:20px;padding:22px 8px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--fg)}
+svg{width:42px;height:42px;display:block;margin:0 auto 8px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style></head><body><main>
+<div class="logo" id="logo"></div><h1 id="name"></h1><p id="tag"></p><nav id="links"></nav>
+<button id="pay" style="width:100%;margin-top:14px;color:var(--fg)">ادفع بانستاباي<br><bdi dir="ltr" style="user-select:all;font-size:13px;overflow-wrap:anywhere">instapay1530e1631c674@instapay</bdi><br><small id="msg" role="status">دوس لنسخ العنوان</small></button>
+</main><script>
+// عدّل البيانات هنا
+const brand={name:"سوق التوفيقية",tag:"كماليات وإكسسوارات السيارات"};
+const links=[
+["انستجرام","https://www.instagram.com/souq_eltawfiqiya?hvrq=MWE0dzh2NTlkbDV2aw%3D%3D&utm_source=qr",'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/>'],
+["فيسبوك","https://www.facebook.com/share/1AG9joD3Vi/?mibextid=wwXIfr",'<path d="M15 3h-2a4 4 0 0 0-4 4v3H6v4h3v7h4v-7h3l1-4h-4V7h3z"/>'],
+["تيك توك","https://www.tiktok.com/@muhab.gohar138?_r=1&_t=ZS-9Cc36ztvQRO",'<path d="M14 3v12a4 4 0 1 1-4-4M14 3c0 3 2 5 5 5"/>'],
+["واتساب","https://wa.me/201147043500",'<path d="M3 21l1.6-4.5A9 9 0 1 1 8 19.6zM9 8c0 4 3 7 7 7"/>'],
+["موقعنا","https://maps.app.goo.gl/fePyjqLK1oc6iLZr9?g_st=iw",'<path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>'],
+["قيّمنا على جوجل","https://www.google.com/search?kgmid=%2Fg%2F11b7k0v19c&hl=en-EG&q=Market%20Commons&shem=epsd1%2Cltae%2Crimspwouoe&shndl=30&source=sh%2Fx%2Floc%2Fosrp%2Fm5%2F4&kgs=900f533e4f2e8bf7",'<path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.600 3 1.1-6.200L3 9.600l6.2-.9z"/>']];
+document.getElementById("name").textContent=brand.name;
+document.getElementById("tag").textContent=brand.tag;
+document.getElementById("logo").textContent=brand.name[0];
+document.getElementById("links").innerHTML=links.map(([n,u,i])=>`<a href="${u}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24">${i}</svg>${n}</a>`).join("");
+document.getElementById("pay").onclick=async()=>{const m=document.getElementById("msg");try{await navigator.clipboard.writeText("instapay1530e1631c674@instapay");m.textContent="اتنسخ العنوان"}catch(e){m.textContent="دوس مطوّل على العنوان وانسخه"}};
+</script></body></html>
