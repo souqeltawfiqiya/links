@@ -16,7 +16,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--fg)}
 svg{width:42px;height:42px;display:block;margin:0 auto 8px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 </style></head><body><main>
 <div class="logo" id="logo"></div><h1 id="name"></h1><p id="tag"></p><nav id="links"></nav>
-<button id="pay" style="width:100%;margin-top:14px;color:var(--fg)">ادفع بانستاباي<br><bdi dir="ltr" style="user-select:all;font-size:13px;overflow-wrap:anywhere">instapay1530e1631c674@instapay</bdi><br><small id="msg" role="status">دوس لنسخ العنوان</small></button>
+<button id="pay" style="width:100%;margin-top:14px;color:var(--fg)">ادفع بانستاباي<br><bdi dir="ltr" style="user-select:all;font-size:13px;overflow-wrap:anywhere">01000819595</bdi><br><small id="msg" role="status">دوس لنسخ الرقم</small></button>
 <button id="wallet" style="width:100%;margin-top:14px;color:var(--fg)">محفظة اتصالات<br><bdi dir="ltr" style="user-select:all;font-size:18px">01100776244</bdi><br><small id="wmsg" role="status">دوس لنسخ الرقم</small></button>
 </main><script>
 // عدّل البيانات هنا
@@ -32,6 +32,6 @@ document.getElementById("name").textContent=brand.name;
 document.getElementById("tag").textContent=brand.tag;
 document.getElementById("logo").innerHTML='<svg viewBox="0 0 24 24" style="width:66px;height:66px;margin:0;stroke-width:2.2"><circle cx="12" cy="12" r="9.5"/><path d="M3 11q9-3 18 0M12 12v9"/><circle cx="12" cy="12" r="2"/></svg>';
 document.getElementById("links").innerHTML=links.map(([n,u,i])=>`<a href="${u}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24">${i}</svg>${n}</a>`).join("");
-document.getElementById("pay").onclick=async()=>{const m=document.getElementById("msg");try{await navigator.clipboard.writeText("instapay1530e1631c674@instapay");m.textContent="اتنسخ العنوان"}catch(e){m.textContent="دوس مطوّل على العنوان وانسخه"}};
+document.getElementById("pay").onclick=async()=>{const m=document.getElementById("msg");try{await navigator.clipboard.writeText("01000819595");m.textContent="اتنسخ الرقم"}catch(e){m.textContent="دوس مطوّل على الرقم وانسخه"}};
 document.getElementById("wallet").onclick=async()=>{const m=document.getElementById("wmsg");try{await navigator.clipboard.writeText("01100776244");m.textContent="اتنسخ الرقم"}catch(e){m.textContent="دوس مطوّل على الرقم وانسخه"}};
 </script></body></html>
